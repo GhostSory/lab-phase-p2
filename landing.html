@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NovaOS — Notre Produit · NovaCore</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<nav>
+  <a class="logo" href="index.html"><span class="logo-dot"></span>NovaCore</a>
+  <button class="menu-toggle" onclick="toggleMenu()" aria-label="Menu">☰</button>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="index.html">Présentation</a></li>
+    <li><a href="landing.html" class="active">Notre Produit</a></li>
+    <li><a href="contact.html" class="nav-cta">Nous Contacter</a></li>
+  </ul>
+</nav>
+
+<main class="main">
+
+  <!-- ══════════════════════════════════════
+       HERO MARKETING
+  ══════════════════════════════════════ -->
+  <section class="landing-hero">
+    <div class="landing-glow"></div>
+    <div class="hero-badge" style="margin:0 auto 28px;justify-content:center;">
+      <span class="badge-pulse"></span>
+      Nouveau produit · NovaOS 2.0
+    </div>
+    <h1 class="landing-title">
+      Pilotez tout votre<br>digital avec <em>NovaOS</em>.
+    </h1>
+    <p class="landing-subtitle">
+      La plateforme tout-en-un pour gérer vos projets, vos déploiements et vos équipes — conçue pour les entreprises qui veulent aller vite et loin.
+    </p>
+    <div class="social-proof">
+      <div class="avatars">
+        <div class="mini-av" style="background:rgba(0,229,200,.2);color:var(--accent);">A</div>
+        <div class="mini-av" style="background:rgba(124,111,253,.2);color:var(--accent3);">K</div>
+        <div class="mini-av" style="background:rgba(255,95,75,.2);color:var(--accent2);">S</div>
+        <div class="mini-av" style="background:rgba(255,184,108,.2);color:#FFB86C;">M</div>
+        <div class="mini-av" style="background:rgba(0,229,200,.15);color:var(--accent);">+</div>
+      </div>
+      <p class="sp-text">Rejoint par <strong>+1 200 entreprises</strong> dans 40 pays</p>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════
+       FORMULAIRE D'INSCRIPTION (lead gen)
+  ══════════════════════════════════════ -->
+  <section class="section" style="padding-top:16px;">
+    <div class="form-wrap">
+      <div class="form-title">Obtenir l'accès anticipé</div>
+      <div class="form-subtitle">Inscrivez-vous pour recevoir une invitation et des informations exclusives sur NovaOS avant le lancement public.</div>
+      <form id="landingForm" onsubmit="submitLandingForm(event)">
+        <div class="form-row-two">
+          <div class="form-row" style="margin-bottom:0;">
+            <label>Prénom *</label>
+            <input type="text" placeholder="Jean" required>
+          </div>
+          <div class="form-row" style="margin-bottom:0;">
+            <label>Nom *</label>
+            <input type="text" placeholder="Dupont" required>
+          </div>
+        </div>
+        <div class="form-row">
+          <label>Email professionnel *</label>
+          <input type="email" placeholder="jean@entreprise.com" required>
+        </div>
+        <div class="form-row">
+          <label>Entreprise</label>
+          <input type="text" placeholder="Nom de votre société">
+        </div>
+        <div class="form-row">
+          <label>Taille de l'équipe</label>
+          <select>
+            <option value="">Sélectionner…</option>
+            <option>1 – 10 personnes</option>
+            <option>11 – 50 personnes</option>
+            <option>51 – 200 personnes</option>
+            <option>200+ personnes</option>
+          </select>
+        </div>
+        <div class="form-row">
+          <label>Ce qui vous intéresse</label>
+          <select>
+            <option value="">Sélectionner…</option>
+            <option>Déploiement CI/CD automatisé</option>
+            <option>Analytics &amp; Monitoring temps réel</option>
+            <option>Gestion de projets &amp; équipes</option>
+            <option>Intégrations et connecteurs</option>
+            <option>Sécurité &amp; conformité</option>
+          </select>
+        </div>
+        <button type="submit" class="form-submit">Obtenir mon accès anticipé →</button>
+        <div class="success-msg" id="landingSuccess">
+          ✓ Merci ! Votre invitation vous sera envoyée sous 24h. Des questions ? <a href="contact.html" style="color:var(--accent);">Contactez-nous →</a>
+        </div>
+      </form>
+      <p class="form-note">🔒 Vos données sont protégées. Aucun spam, jamais.</p>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════
+       APERÇU PRODUIT — screenshot
+  ══════════════════════════════════════ -->
+  <section class="section" style="padding-top:0;">
+    <div class="section-label" style="text-align:center;margin-bottom:16px;">Interface NovaOS</div>
+    <h2 class="section-title" style="text-align:center;margin-bottom:36px;">
+      Un tableau de bord<br>conçu pour la clarté.
+    </h2>
+    <div class="screenshot-wrap">
+      <img
+        src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1200&q=80"
+        alt="Interface NovaOS dashboard"
+        loading="lazy"
+      />
+      <div class="screenshot-badge">NovaOS · Live Preview</div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════
+       AVANTAGES PRODUIT
+  ══════════════════════════════════════ -->
+  <section class="section" style="padding-top:60px;">
+    <div class="section-label">Pourquoi NovaOS ?</div>
+    <h2 class="section-title">Tout ce dont vous<br>avez besoin.</h2>
+    <p class="section-desc">Une seule plateforme pour centraliser vos opérations, piloter vos équipes et déployer vos applications.</p>
+    <div class="benefits-grid">
+      <div class="benefit-card">
+        <div class="benefit-icon" style="background:rgba(0,229,200,.1);color:var(--accent);">🚀</div>
+        <div>
+          <div class="benefit-title">Déploiement en 1 clic</div>
+          <p class="benefit-desc">Mettez votre application en production instantanément avec notre pipeline CI/CD intégré et optimisé.</p>
+        </div>
+      </div>
+      <div class="benefit-card">
+        <div class="benefit-icon" style="background:rgba(124,111,253,.1);color:var(--accent3);">📊</div>
+        <div>
+          <div class="benefit-title">Analytics temps réel</div>
+          <p class="benefit-desc">Dashboards live, alertes intelligentes et rapports automatisés pour des décisions éclairées.</p>
+        </div>
+      </div>
+      <div class="benefit-card">
+        <div class="benefit-icon" style="background:rgba(255,95,75,.1);color:var(--accent2);">🔒</div>
+        <div>
+          <div class="benefit-title">Sécurité enterprise</div>
+          <p class="benefit-desc">Chiffrement bout en bout, SSO, audit logs et conformité RGPD inclus dans tous les plans.</p>
+        </div>
+      </div>
+      <div class="benefit-card">
+        <div class="benefit-icon" style="background:rgba(255,184,108,.1);color:#FFB86C;">🤝</div>
+        <div>
+          <div class="benefit-title">Collaboration fluide</div>
+          <p class="benefit-desc">Gestion des rôles, commentaires contextuels et notifications intelligentes pour toute l'équipe.</p>
+        </div>
+      </div>
+      <div class="benefit-card">
+        <div class="benefit-icon" style="background:rgba(0,229,200,.1);color:var(--accent);">⚡</div>
+        <div>
+          <div class="benefit-title">Performance extrême</div>
+          <p class="benefit-desc">Infrastructure sur 12 régions pour des temps de réponse inférieurs à 50 ms partout dans le monde.</p>
+        </div>
+      </div>
+      <div class="benefit-card">
+        <div class="benefit-icon" style="background:rgba(124,111,253,.1);color:var(--accent3);">🔌</div>
+        <div>
+          <div class="benefit-title">300+ intégrations</div>
+          <p class="benefit-desc">Connectez NovaOS à Slack, Jira, GitHub, Salesforce et plus de 300 outils tiers.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── CTA → contact.html ── -->
+  <div class="cta-banner">
+    <div>
+      <div class="cta-title">Des questions sur<br><em>NovaOS ?</em></div>
+      <p style="color:var(--muted);margin-top:12px;">Notre équipe répond en moins de 2 heures ouvrées.</p>
+    </div>
+    <a class="btn-primary" style="font-size:16px;padding:16px 36px;white-space:nowrap;" href="contact.html">
+      Contacter l'équipe →
+    </a>
+  </div>
+
+  <footer>
+    <div class="footer-copy">© 2025 NovaCore. Tous droits réservés.</div>
+    <div class="footer-links">
+      <a href="index.html">Présentation</a>
+      <a href="landing.html">Notre Produit</a>
+      <a href="contact.html">Contact</a>
+    </div>
+  </footer>
+
+</main>
+<script src="main.js"></script>
+</body>
+</html>
